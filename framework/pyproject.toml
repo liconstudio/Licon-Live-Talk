@@ -1,0 +1,38 @@
+[project]
+name = "licon-live-talk-runtime"
+version = "1.0.0"
+description = "Runtime environment for Licon Live Talk"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "torch==2.7.1",
+    "torchvision==0.22.1",
+    "torchaudio==2.7.1",
+    "transformers==5.15.0",
+    "accelerate==1.14.0",
+    "safetensors==0.8.0",
+    "einops==0.8.2",
+    "numpy==2.4.6",
+    "scipy==1.17.1",
+    "av==18.1.0",
+    "tqdm==4.70.0",
+    "pillow==12.3.0",
+    "openimageio==3.1.16.0",
+    "cloudpickle==3.1.2",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+torch = { index = "pytorch" }
+torchaudio = { index = "pytorch" }
+torchvision = { index = "pytorch" }
+
+[[tool.uv.index]]
+name = "pytorch"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true
+
+[[tool.uv.index]]
+name = "pypi"
+url = "https://pypi.org/simple"

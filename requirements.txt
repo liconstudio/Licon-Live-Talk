@@ -1,0 +1,14 @@
+torch==2.7.1+cu126
+torchvision==0.22.1+cu126
+torchaudio==2.7.1+cu126
+transformers==5.15.0
+accelerate==1.14.0
+safetensors==0.8.0
+einops==0.8.2
+numpy==2.4.6
+scipy==1.17.1
+av==18.1.0
+tqdm==4.70.0
+pillow==12.3.0
+openimageio==3.1.16.0
+cloudpickle==3.1.2
